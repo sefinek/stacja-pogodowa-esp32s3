@@ -2,7 +2,7 @@
 
 Firmware for a mini weather station on the [LILYGO T-ETH-Elite (ESP32-S3)](images/S67bc5455b73e4120871490f515895578H.avif). Reads indoor/outdoor temperature, humidity, and pressure, light, rain, and gas/smoke (MQ-2), exposes a dashboard + JSON API over HTTP, and a remote console (WebSocket, BLE, USB Serial).
 
-Live sensor data from my station: https://beta.sefinek.net/projects/pogoda-zachodniopomorskie
+Live sensor data from my station: https://sefinek.net/projects/pogoda-zachodniopomorskie
 
 Below is a screenshot of the HTTP dashboard served by the ESP32-S3.
 
